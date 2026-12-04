@@ -3,15 +3,15 @@
 > [!CAUTION]
 > これらのパッチは、個人利用を目的として作成されました。
 
-> [!Note]
-> FC
+> [!IMPORTANT]
+> Enjoy Famicom!
 - [FC - Captain Tsubasa Vol. II save & fastforward-jp](#fc---captain-tsubasa-vol-ii-save--fastforward-jp)
 - [FC - Dragon Quest III dash & record-jp](#fc---dragon-quest-iii-dash--record-jp)
 - [FC - WreckingCrew 2P CO-OP](#fc---wreckingcrew-2p-co-op)
 - [FC - Wizardry I - Gold](#fc---wizardry-i---gold)
 
-> [!Note]
-> SFC
+> [!IMPORTANT]
+> Enjoy Super Famicom!
 - none
 
 　　　
