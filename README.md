@@ -3,10 +3,15 @@
 > [!CAUTION]
 > これらのパッチは、個人利用を目的として作成されました。
 
+> [!Note]
+> FC
 - [NIGHT STRIKER](#night-striker-1989)
 - [CHASE H.Q.](#chase-hq-1988)
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
 - [Continental Circus](#continental-circus-1987)
+
+> [!Note]
+> SFC
 - [Aqua Jack](#aqua-jack-1990)
 
 　　　
@@ -26,7 +31,6 @@
 
 ## サポート
 
-|-|-|
 | Database match | Captain Tsubasa Vol. II - Super Striker (Japan).nes |
 | File/ROM SHA-1 | 43c26781d88e062afa81c1a32f8345011fe53b8c |
 ※NESエミュレータ／Mister FPGA NESコア／EverDrive N8 PRO Fami にて確認済み
