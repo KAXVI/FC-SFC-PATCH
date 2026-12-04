@@ -1,18 +1,34 @@
-# FC-PATCH
+# FC-SFC-PATCH
 
-## Captain Tsubasa Vol. II save & fastforward-jp
+> [!CAUTION]
+> これらのパッチは、個人利用を目的として作成されました。
 
-・vhernandezm 氏の [Captain Tsubasa Vol. II: Super Striker - PLUS](https://www.romhacking.net/hacks/10127/) から、セーブ・ロード機能をオリジナル版に移植\
-・試合中にセレクトボタンを押している間、早送りできる機能を追加
+- [NIGHT STRIKER](#night-striker-1989)
+- [CHASE H.Q.](#chase-hq-1988)
+- [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
+- [Continental Circus](#continental-circus-1987)
+- [Aqua Jack](#aqua-jack-1990)
+
+　　　
+
+# FC - Captain Tsubasa Vol. II save & fastforward-jp
+
+## 機能
+
+ - vhernandezm 氏の [Captain Tsubasa Vol. II: Super Striker - PLUS](https://www.romhacking.net/hacks/10127/) から、セーブ・ロード機能をオリジナル版に移植
+ - 試合中にセレクトボタンを押している間、早送りできる機能を追加
 
 セーブ時\
-<img src="docs\image/t2_2_1.png" width="30%"> <img src="docs\image/t2_2_2.png" width="30%">
+<img src="docs\image\t2_2_1.png" width="30%"> <img src="docs\image\t2_2_2.png" width="30%">
 
 ロード時\
-<img src="docs\image/t2_1_1.png" width="30%"> <img src="docs\image/t2_1_2.png" width="30%">
+<img src="docs\image\t2_1_1.png" width="30%"> <img src="docs\image\t2_1_2.png" width="30%">
 
-Database match: Captain Tsubasa Vol. II - Super Striker (Japan).nes\
-File/ROM SHA-1: 43c26781d88e062afa81c1a32f8345011fe53b8c\
+## サポート
+
+|-|-|
+| Database match | Captain Tsubasa Vol. II - Super Striker (Japan).nes |
+| File/ROM SHA-1 | 43c26781d88e062afa81c1a32f8345011fe53b8c |
 ※NESエミュレータ／Mister FPGA NESコア／EverDrive N8 PRO Fami にて確認済み
 
 
