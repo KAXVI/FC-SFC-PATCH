@@ -8,7 +8,7 @@
 - [FC - Captain Tsubasa Vol. II save & fastforward-jp](#fc---captain-tsubasa-vol-ii-save--fastforward-jp)
 - [FC - Dragon Quest III dash & record-jp](#fc---dragon-quest-iii-dash--record-jp)
 - [FC - WreckingCrew 2P CO-OP](#fc---wreckingcrew-2p-co-op)
-- [FC - Wizardry I - Gold(#fc---wizardry-i---gold)
+- [FC - Wizardry I - Gold](#fc---wizardry-i---gold)
 
 > [!Note]
 > SFC
@@ -91,20 +91,20 @@ Bボタンを押している間、内部移動速度モードが反転する\
 
 ### 機能
 
-- ダンジョン内の移動時にアニメーションを追加（ダンジョンの描画は「面画」に固定される）
+- ダンジョン内の移動時にアニメーションを追加（ダンジョンの描画は「面画」に固定される）\
 　　<img src="docs\image/wiz_0101.png" width="30%">
 
 - 戦闘開始時にモンスターのプレビュー表示を追加\
 モンスターとの通常エンカウント時に、先頭3種までのモンスターグラフィックを表示\
-（敵が先制した場合や、敵がこちらに気づいていない場合は、プレビューは省略される）
+（敵が先制した場合や、敵がこちらに気づいていない場合は、プレビューは省略される）\
 　　<img src="docs\image/wiz_0201.png" width="30%">
 
 - 訓練場メニューの「じゅんばんを　かえる」を追加\
-SFC版ウィザードリィV基準のキャラクターの並び替え機能
+SFC版ウィザードリィV基準のキャラクターの並び替え機能\
 　　<img src="docs\image/wiz_0301.png" width="30%"> <img src="docs\image/wiz_0302.png" width="30%">
 
 - デュマピック使用時のマップ表示、および踏破マスのオートマップ機能を追加\
-マロール使用時は同様のマップを使用してマス指定が可能
+マロール使用時は同様のマップを使用してマス指定が可能\
 　　<img src="docs\image/wiz_0401.png" width="30%"> <img src="docs\image/wiz_0402.png" width="30%">
 
 - Chaotic Gate 氏の [Wizardry I - Resolution](https://advent.ivory.ne.jp/gate/wizardry/index.html) を組み込み反映
@@ -112,11 +112,11 @@ SFC版ウィザードリィV基準のキャラクターの並び替え機能
 ### 調整
 
 - タイトル画面のSELECT SWITCH内の選択項目について、\
-現在選択されているフォントカラーを白に変更し、わかりやすいように調整
+現在選択されているフォントカラーを白に変更し、わかりやすいように調整\
 　　<img src="docs\image/wiz_0501.png" width="30%">
 
 - 後発のシリーズタイトルにあわせ、\
-まちはずれメニューの「ちかめいきゅうに　はいる」を、リストの一番上に移動
+まちはずれメニューの「ちかめいきゅうに　はいる」を、リストの一番上に移動\
 　　<img src="docs\image/wiz_0502.png" width="30%">
 
 ### サポート
