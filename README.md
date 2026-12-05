@@ -16,7 +16,10 @@
 
 　　　
 
-# FC - Captain Tsubasa Vol. II save & fastforward-jp
+# FC : Captain Tsubasa Vol. II save & fastforward-jp
+
+ファミコン「キャプテン翼 II スーパーストライカー」に、以下の機能を追加します。\
+オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
 
 ### 機能
 
@@ -38,7 +41,10 @@
 
 　　　
 
-# FC - Dragon Quest III dash & record-jp
+# FC : Dragon Quest III dash & record-jp
+
+ファミコン「ドラゴンクエストIII そして伝説へ…」に、以下の機能を追加します。\
+オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
 
 ### 機能
 
@@ -53,10 +59,10 @@ Bボタンを押している間、内部移動速度モードが反転する\
 コマンドが「はしる」の時：内部は通常の歩きモード → Bボタンを押している間走る
 
 　　どこでもセーブ\
-　　<img src="docs\image/dq3_s.png" width="30%">
+　　<img src="docs\image\dq3_s.png" width="30%">
 
 　　内部移動速度モード切替\
-　　<img src="docs\image/dq3_d1.png" width="30%"> <img src="docs\image/dq3_d2.png" width="30%">
+　　<img src="docs\image\dq3_d1.png" width="30%"> <img src="docs\image\dq3_d2.png" width="30%">
 
 ### サポート
 
@@ -67,7 +73,10 @@ Bボタンを押している間、内部移動速度モードが反転する\
 
 　　　
 
-# FC - WreckingCrew 2P CO-OP
+# FC : WreckingCrew 2P CO-OP
+
+ファミコン「レッキングクルー」に、以下の機能を追加します。\
+オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
 
 ### 機能
 
@@ -76,7 +85,7 @@ Bボタンを押している間、内部移動速度モードが反転する\
 ブラッキーは常に裏にいて、敵に触れても画面外に出ても死なないため、マリオをサポートしてプレイ
 
 　　2P同時協力プレイ\
-　　<img src="docs\image/wc_2p_1.png" width="30%"> <img src="docs\image/wc_2p_2.png" width="30%">
+　　<img src="docs\image\wc_2p_1.png" width="30%"> <img src="docs\image\wc_2p_2.png" width="30%">
 
 ### サポート
 
@@ -87,7 +96,10 @@ Bボタンを押している間、内部移動速度モードが反転する\
 
 　　　
 
-# FC - Wizardry I - Gold
+# FC : Wizardry I - Gold
+
+ファミコン「ウィザードリィ 狂王の試練場」に、以下の機能を追加します。\
+オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
 
 ### 機能
 
@@ -97,15 +109,15 @@ Bボタンを押している間、内部移動速度モードが反転する\
 - 戦闘開始時にモンスターのプレビュー表示を追加\
 モンスターとの通常エンカウント時に、先頭3種までのモンスターグラフィックを表示\
 （敵が先制した場合や、敵がこちらに気づいていない場合は、プレビューは省略される）\
-　　<img src="docs\image/wiz_0201.png" width="30%">
+　　<img src="docs\image\wiz_0201.png" width="30%">
 
 - 訓練場メニューの「じゅんばんを　かえる」を追加\
 SFC版ウィザードリィV基準のキャラクターの並び替え機能\
-　　<img src="docs\image/wiz_0301.png" width="30%"> <img src="docs\image/wiz_0302.png" width="30%">
+　　<img src="docs\image\wiz_0301.png" width="30%"> <img src="docs\image\wiz_0302.png" width="30%">
 
 - デュマピック使用時のマップ表示、および踏破マスのオートマップ機能を追加\
 マロール使用時は同様のマップを使用してマス指定が可能\
-　　<img src="docs\image/wiz_0401.png" width="30%"> <img src="docs\image/wiz_0402.png" width="30%">
+　　<img src="docs\image\wiz_0401.png" width="30%"> <img src="docs\image\wiz_0402.png" width="30%">
 
 - Chaotic Gate 氏の [Wizardry I - Resolution](https://advent.ivory.ne.jp/gate/wizardry/index.html) を組み込み反映
 
@@ -113,11 +125,11 @@ SFC版ウィザードリィV基準のキャラクターの並び替え機能\
 
 - タイトル画面のSELECT SWITCH内の選択項目について、\
 現在選択されているフォントカラーを白に変更し、わかりやすいように調整\
-　　<img src="docs\image/wiz_0501.png" width="30%">
+　　<img src="docs\image\wiz_0501.png" width="30%">
 
 - 後発のシリーズタイトルにあわせ、\
 まちはずれメニューの「ちかめいきゅうに　はいる」を、リストの一番上に移動\
-　　<img src="docs\image/wiz_0502.png" width="30%">
+　　<img src="docs\image\wiz_0502.png" width="30%">
 
 ### サポート
 
@@ -127,3 +139,42 @@ SFC版ウィザードリィV基準のキャラクターの並び替え機能\
 　※NESエミュレータ／Mister FPGA NESコア／EverDrive N8 PRO Fami にて確認済み
 
 
+　　　
+
+# SFC : SRW4 - Combat Custom
+
+スーパーファミコン「第4次スーパーロボット大戦」に、以下の機能を追加します。\
+オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
+
+### 機能
+
+- 戦闘アニメのON/OFF機能を追加\
+戦闘開始前にセレクトボタンで切り替え可能\
+戦闘アニメをOFFにすると、戦闘はミニ戦闘画面で行われる\
+
+　　戦闘アニメのON/OFF切り替え\
+　　<img src="docs\image\SRW4_000.png" width="30%">
+
+　　ミニ戦闘画面\
+　　<img src="docs\image\SRW4_001.png" width="30%"> <img src="docs\image\SRW4_002.png" width="30%">
+
+- 上記機能追加に付随して、味方攻撃時に攻撃確認画面を追加
+
+- 戦闘中にBボタンで戦闘終了機能を追加\
+  戦闘中にAボタンを長押ししている間、戦闘アニメの3倍速モードを追加\
+  （戦闘中の上記機能のキーキャプションは、セレクトボタンでON/OFFできる）\
+　　<img src="docs\image\SRW4_003.png" width="30%"> <img src="docs\image\SRW4_004.png" width="30%">
+
+### 調整
+
+- シナリオ「ダカールの日」の次のステージにおいて、\
+コンバトラーとダンクーガの離脱機体の選択時に、「他の戦力を回す」として、どちらも離脱しない選択肢を追加\
+コンバトラーかダンクーガを選択すればオリジナル通りに進行させることも可能\
+　　<img src="docs\image\SRW4_005.png" width="30%">
+
+### サポート
+
+- Database match: Dai-4-ji Super Robot Taisen (Japan).sfc
+- File/ROM SHA-1: 3ec883d427724d6dc655f431f901cde60d16af3e
+
+　※NESエミュレータ／Mister FPGA NESコア／EverDrive N8 PRO Fami にて確認済み
