@@ -18,10 +18,10 @@
 
 # キャプテン翼 II スーパーストライカー
 
-## FC : Captain Tsubasa Vol. II save & fastforward-jp
-
 ファミコン「キャプテン翼 II スーパーストライカー」に、以下の機能を追加します。\
 オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
+
+## FC : Captain Tsubasa Vol. II save & fastforward-jp
 
 ### 機能
 
