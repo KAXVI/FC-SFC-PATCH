@@ -5,14 +5,14 @@
 
 > [!IMPORTANT]
 > Enjoy Famicom!
-- [FC - Captain Tsubasa Vol. II save & fastforward-jp](#fc---captain-tsubasa-vol-ii-save--fastforward-jp)
-- [FC - Dragon Quest III dash & record-jp](#fc---dragon-quest-iii-dash--record-jp)
-- [FC - WreckingCrew 2P CO-OP](#fc---wreckingcrew-2p-co-op)
-- [FC - Wizardry I - Gold](#fc---wizardry-i---gold)
+- [キャプテン翼 II スーパーストライカー](#キャプテン翼-ii-スーパーストライカー)
+- [ドラゴンクエスト III そして伝説へ...](#ドラゴンクエスト-iii-そして伝説へ)
+- [レッキングクルー](#レッキングクルー)
+- [ウィザードリィ 狂王の試練場](#第4次スーパーロボット大戦)
 
 > [!IMPORTANT]
 > Enjoy Super Famicom!
-- none
+- [第4次スーパーロボット大戦](#第4次スーパーロボット大戦)
 
 　　　
 
@@ -43,7 +43,7 @@
 
 　　　
 
-# ドラゴンクエストIII そして伝説へ…
+# ドラゴンクエスト III そして伝説へ…
 
 ファミコン「ドラゴンクエストIII そして伝説へ…」に、以下の機能を追加します。\
 オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
