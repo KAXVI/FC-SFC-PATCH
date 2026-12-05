@@ -16,10 +16,12 @@
 
 　　　
 
-# FC : Captain Tsubasa Vol. II save & fastforward-jp
+# キャプテン翼 II スーパーストライカー
 
 ファミコン「キャプテン翼 II スーパーストライカー」に、以下の機能を追加します。\
 オリジナルのゲーム性は損なわず、より快適にプレイできることを目的としています。
+
+## FC : Captain Tsubasa Vol. II save & fastforward-jp
 
 ### 機能
 
@@ -150,7 +152,7 @@ SFC版ウィザードリィV基準のキャラクターの並び替え機能\
 
 - 戦闘アニメのON/OFF機能を追加\
 戦闘開始前にセレクトボタンで切り替え可能\
-戦闘アニメをOFFにすると、戦闘はミニ戦闘画面で行われる\
+戦闘アニメをOFFにすると、戦闘はミニ戦闘画面で行われる
 
 　　戦闘アニメのON/OFF切り替え\
 　　<img src="docs\image\SRW4_000.png" width="30%">
@@ -177,4 +179,4 @@ SFC版ウィザードリィV基準のキャラクターの並び替え機能\
 - Database match: Dai-4-ji Super Robot Taisen (Japan).sfc
 - File/ROM SHA-1: 3ec883d427724d6dc655f431f901cde60d16af3e
 
-　※NESエミュレータ／Mister FPGA NESコア／EverDrive N8 PRO Fami にて確認済み
+　※SNESエミュレータ／Mister FPGA SNESコア／EverDrive FXPAK PRO にて確認済み
